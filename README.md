@@ -1,5 +1,3 @@
-[![Full-Stack Developer — Swift, Kotlin, Node.js, React](./assets/intro.svg)](https://teal-portfolio.vercel.app/)
-
 # 안녕하세요, 풀스택 개발자 이병현입니다.
 
 **러닝포인트에서 랭킹마라톤의 iOS와 Android 앱, 서버, 웹사이트와 관리자 페이지를 개발합니다.**
